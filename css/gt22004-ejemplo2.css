@@ -1,0 +1,28 @@
+pais {
+  display: block;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background-color: #f9f9f9;
+  padding: 15px;
+}
+
+departamento {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  border-left: 4px solid #1E3A8A;
+  background-color: #eef2ff;
+}
+
+cabecera {
+  display: block;
+  font-weight: bold;
+  color: #1E3A8A;
+  margin-bottom: 5px;
+}
+
+habitantes, altura {
+  display: block;
+  margin-left: 10px;
+  color: #444;
+}

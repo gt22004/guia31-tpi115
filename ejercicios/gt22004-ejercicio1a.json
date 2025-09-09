@@ -1,0 +1,21 @@
+{
+  "pais": {
+    "departamento": [
+      {
+        "cabecera": "San Salvador",
+        "habitantes": "1,700,000",
+        "altura": "545 MSNM"
+      },
+      {
+        "cabecera": "Ciudad de Santa Ana",
+        "habitantes": "552,938",
+        "altura": "665 MSNM"
+      },
+      {
+        "cabecera": "Ciudad de San Miguel",
+        "habitantes": "447,634",
+        "altura": "129 MSNM"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+pais {
+  display: block;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9; 
+  padding: 20px;
+  border: 2px solid #1E3A8A;
+  border-radius: 10px;
+}
+
+pais::before {
+  content: "País: " attr(nombre) " | Moneda: " attr(modena) " | Idioma: " attr(idioma) " (" attr(idiomaNativo) ")";
+  display: block;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #1E3A8A;
+  margin-bottom: 15px;
+}
+
+departamento {
+  display: block;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 10px 0;
+  box-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+}
+
+departamento::before {
+  content: "Departamento " attr(id) ": " attr(nombre);
+  display: block;
+  font-weight: bold;
+  color: #201de0;
+  margin-bottom: 8px;
+  font-size: 1.1em;
+}
+
+cabecera {
+  display: block;
+  font-weight: bold;
+  margin-left: 10px;
+  color: #333;
+}
+
+habitantes {
+  display: block;
+  margin-left: 10px;
+  color: #444;
+}
+
+altura {
+  display: block;
+  margin-left: 10px;
+  color: #555;
+  font-style: italic;
+}

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="../css/gt22004-ejercicio1.css"?>
+<!-- ejercicio1b.xml  GT22004 -->
+<fichero>
+  <ficha id="1" fechaingreso="1/11/2012">
+    <nombre>Antonio</nombre>
+    <apellido>Barbero</apellido>
+    <direccion>Calle de Los Andes, 45</direccion>
+  </ficha>
+  <ficha id="2" fechaingreso="20/08/2012">
+    <nombre>Jose</nombre>
+    <apellido>Garcia</apellido>
+    <direccion pais="El Salvador" departamento="San Salvador">
+      <codigoPostal>1104</codigoPostal>
+      <direccionExacta>Mejicanos, urbanizacion la gloria</direccionExacta>
+    </direccion>
+    <telefono extencion="+503">7785-5495</telefono>
+    <email>gt22004@ues.edu.sv</email>
+    <url>gt22004.github.io</url>
+  </ficha>
+    <ficha id="3" fechaingreso="20/08/2012">
+    <nombre>Jose</nombre>
+    <apellido>Garcia</apellido>
+    <direccion pais="El Salvador" departamento="San Salvador">
+      <codigoPostal>1104</codigoPostal>
+      <direccionExacta>Mejicanos, urbanizacion la gloria</direccionExacta>
+    </direccion>
+    <telefono extencion="+503">7785-5495</telefono>
+    <email>gt22004@ues.edu.sv</email>
+    <url>gt22004.github.io</url>
+    <dui></dui>
+    <isss></isss>
+    <afp></afp>
+    </ficha>
+</fichero> 

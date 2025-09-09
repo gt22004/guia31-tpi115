@@ -1,0 +1,36 @@
+{
+  "fichero": {
+    "ficha": [
+      {
+        "nombre": "Antonio",
+        "apellido": "Barbero",
+        "direccion": "Calle de Los Andes, 45"
+      },
+      {
+        "nombre": "Jose",
+        "apellido": "Garcia",
+        "direccion": {
+          "codigoPostal": 1104,
+          "direccionExacta": "Mejicanos, urbanizacion la gloria"
+        },
+        "telefono": "7785-5495",
+        "email": "gt22004@ues.edu.sv",
+        "url": "gt22004.github.io"
+      },
+      {
+        "nombre": "Jose",
+        "apellido": "Garcia",
+        "direccion": {
+          "codigoPostal": 1104,
+          "direccionExacta": "Mejicanos, urbanizacion la gloria"
+        },
+        "telefono": "7785-5495",
+        "email": "gt22004@ues.edu.sv",
+        "url": "gt22004.github.io",
+        "dui": "",
+        "isss": "",
+        "afp": ""
+      }
+    ]
+  }
+}
